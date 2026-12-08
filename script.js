@@ -4,13 +4,13 @@ function showModal() {
   // essentially you have a second page that is "position: fixed" filling up the screen, but it is in "display: none" so you can't see it!
   document.getElementById("myModal").style.display = "flex";
 }
-const talk = ["images/talking/talk2.png", "images/talking/talk3.png"];
+//const talk = ["images/talking/talk2.png", "images/talking/talk3.png"];
 
-var i = 0;
-function talking() {
-  document.getElementById("talk").src = text[i];
-  i++;
-}
+//var i = 0;
+//function talking() {
+//document.getElementById("talk").src = text[i];
+// i++;
+//}
 
 function hideModal() {
   document.getElementById("myModal").style.display = "none";
