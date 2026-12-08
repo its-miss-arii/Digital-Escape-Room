@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>stage 5</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div>
+      <img
+        class="clickable"
+        onclick="talking()"
+        id="talk"
+        src="images/talking/talk1.png"
+      />
+    </div>
+    <div class="s-row" id="s1-row">
+      <div class="box center-content">
+        <img
+          class="speaker1 speaker1Clickable"
+          src="images/speaker.png"
+          onclick="playmeow3()"
+        />
+      </div>
+      <div class="t-row" id="t-row">
+        <div class="r-box">
+          <img
+            class="cat clickableFlipped"
+            src="images/injured_cat.png"
+            onclick="square()"
+          />
+        </div>
+        <div class="l-box"></div>
+      </div>
+      <div class="box center-content">
+        <img
+          class="speaker2 speaker2Clickable"
+          src="images/speaker.png"
+          onclick="playmeow1()"
+        />
+      </div>
+    </div>
+    <div class="s-box" id="screen" onclick="showModal()">
+      <img class="clickable sticky" src="images/small_sticky.png" id="stick" />
+    </div>
+
+    <div class="s-row" id="s2-row">
+      <div class="box center-content">
+        <img
+          class="speaker3 speaker3Clickable"
+          src="images/speaker.png"
+          onclick="playmeow7()"
+        />
+      </div>
+      <div class="t-row">
+        <div class="r-box"></div>
+        <div class="l-box" id="l-box">
+          <img
+            class="phone clickable"
+            src="images/phone.png"
+            id="phone"
+            onclick="dialPolice()"
+          />
+        </div>
+      </div>
+      <div class="box">
+        <img
+          class="speaker4 speaker4Clickable"
+          src="images/speaker.png"
+          onclick="playmeow4()"
+        />
+      </div>
+    </div>
+    <div class="modal center-content" id="myModal">
+      <span class="close" onclick="hideModal()">&times;</span>
+      <div class="modal-body">
+        <div class="modal-rectangle slate center-content">
+          <div class="modal-row purple center-content">
+            <h2 id="currentNumber"></h2>
+          </div>
+          <div class="modal-row">
+            <div class="modal-box center-content">
+              <img
+                class="clickable"
+                src="images/pin/one.png"
+                onclick="number1key()"
+              />
+            </div>
+            <div class="modal-box center-content">
+              <img
+                class="clickable"
+                src="images/pin/two.png"
+                onclick="number2key()"
+              />
+            </div>
+            <div class="modal-box center-content">
+              <img
+                class="clickable"
+                src="images/pin/three.png"
+                onclick="number3key()"
+              />
+            </div>
+          </div>
+          <div class="modal-row">
+            <div class="modal-box center-content">
+              <img
+                class="clickable"
+                src="images/pin/four.png"
+                onclick="number4key()"
+              />
+            </div>
+            <div class="modal-box center-content">
+              <img
+                class="clickable"
+                src="images/pin/five.png"
+                onclick="number5key()"
+              />
+            </div>
+            <div class="modal-box center-content">
+              <img
+                class="clickable"
+                src="images/pin/six.png"
+                onclick="number6key()"
+              />
+            </div>
+          </div>
+          <div class="modal-row">
+            <div class="modal-box center-content">
+              <img
+                class="clickable"
+                src="images/pin/seven.png"
+                onclick="number7key()"
+              />
+            </div>
+            <div class="modal-box center-content">
+              <img
+                class="clickable"
+                src="images/pin/eight.png"
+                onclick="number8key()"
+              />
+            </div>
+            <div class="modal-box center-content">
+              <img
+                src="images/pin/clear-symbol.png"
+                class="clickable"
+                onclick="clearnum()"
+              />
+            </div>
+          </div>
+        </div>
+        <div class="modal-rectangle2">
+          <img src="images/sticky_note.png" />
+          <img class="red-sticky" src="images/colors/red.png" />
+          <img class="blue-sticky" src="images/colors/blue.png" />
+          <img class="pink-sticky" src="images/colors/pink.png" />
+          <img class="green-sticky" src="images/colors/green.png" />
+          <h1>Count the meows & unlock the phone by following this code!</h1>
+        </div>
+      </div>
+    </div>
+    <div
+      class="gold square clickable"
+      onclick="bigSquare()"
+      id="lilSquare"
+    ></div>
+    <div class="gold b-square" onclick="noSquare()" id="bigSquare">
+      <h3>The last speaker is shining in your face. Click square to close.</h3>
+    </div>
+    <audio src="sounds/one_meow.mp3" id="meow1"></audio>
+    <audio src="sounds/three_meows.mp3" id="meow3"></audio>
+    <audio src="sounds/four_meows.mp3" id="meow4"></audio>
+    <audio src="sounds/seven_meows.mp3" id="meow7"></audio>
+    <audio src="sounds/dialing.mp3" id="dial"></audio>
+    <audio src="sounds/growl.mp3" id="angry"></audio>
+  </body>
+  <script src="script.js"></script>
+</html>
