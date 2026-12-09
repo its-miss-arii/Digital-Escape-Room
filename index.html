@@ -8,11 +8,32 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div>
+      <img
+        class="clickable dialogue"
+        onclick="talking()"
+        id="talk"
+        src="images/talking/talk1.png"
+      />
+    </div>
+    <div>
+      <img
+        class="stairs clickable"
+        onclick="end()"
+        id="stairs"
+        src="images/stairs.png"
+      />
+    </div>
+    <div>
+      <img class="picture" id="picture" src="images/end.png" />
+    </div>
+
     <div class="s-row" id="s1-row">
       <div class="box center-content">
         <img
           class="speaker1 speaker1Clickable"
           src="images/speaker.png"
+          id="speaker1"
           onclick="playmeow3()"
         />
       </div>
@@ -21,6 +42,7 @@
           <img
             class="cat clickableFlipped"
             src="images/injured_cat.png"
+            id="cat"
             onclick="square()"
           />
         </div>
@@ -30,6 +52,7 @@
         <img
           class="speaker2 speaker2Clickable"
           src="images/speaker.png"
+          id="speaker2"
           onclick="playmeow1()"
         />
       </div>
@@ -43,6 +66,7 @@
         <img
           class="speaker3 speaker3Clickable"
           src="images/speaker.png"
+          id="speaker3"
           onclick="playmeow7()"
         />
       </div>
@@ -61,6 +85,7 @@
         <img
           class="speaker4 speaker4Clickable"
           src="images/speaker.png"
+          id="speaker4"
           onclick="playmeow4()"
         />
       </div>
