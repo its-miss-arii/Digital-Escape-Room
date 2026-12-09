@@ -36,6 +36,14 @@ body {
   background-size: 100% 100%;
 }
 
+.dialogue {
+  position: fixed;
+  left: 20%;
+  bottom: 5%;
+  width: 60%;
+  height: 40%;
+}
+
 .b-row {
   height: 50%;
   width: 100%;
@@ -91,6 +99,7 @@ img {
   max-width: 100%;
 }
 .cat {
+  display: none;
   max-height: 30%;
   max-width: 30%;
   position: fixed;
@@ -98,7 +107,17 @@ img {
   top: 38%;
   transform: scaleX(-1);
 }
+.stairs {
+  display: none;
+  position: fixed;
+  right: 20%;
+  bottom: 20%;
+}
+.picture {
+  display: none;
+}
 .speaker1 {
+  display: none;
   max-height: 9%;
   max-width: 9%;
   position: fixed;
@@ -106,6 +125,7 @@ img {
   top: 47%;
 }
 .speaker2 {
+  display: none;
   max-height: 7%;
   max-width: 7%;
   position: fixed;
@@ -114,6 +134,7 @@ img {
   opacity: 0;
 }
 .speaker3 {
+  display: none;
   max-height: 10%;
   max-width: 10%;
   position: fixed;
@@ -122,6 +143,7 @@ img {
   opacity: 0.5;
 }
 .speaker4 {
+  display: none;
   max-height: 20%;
   max-width: 20%;
   position: fixed;
@@ -263,6 +285,7 @@ img {
   height: 100%;
   display: flex;
 }
+
 /* close button */
 .close {
   color: #aaaaaa;
