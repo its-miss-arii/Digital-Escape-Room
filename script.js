@@ -4,20 +4,25 @@ function showModal() {
   // essentially you have a second page that is "position: fixed" filling up the screen, but it is in "display: none" so you can't see it!
   document.getElementById("myModal").style.display = "flex";
 }
-const talk = ["images/talking/talk2.png", "images/talking/talk3.png"];
+let currentStoryScene = 0;
+function nextStoryScene() {
+  const scenes = document.querySelectorAll(".story-scene");
 
-var i = 0;
-function talking() {
-  document.getElementById("talk").src = talk[i];
-  i++;
-  if (i == 3) {
-    document.getElementById("talk").style.display = "none";
+  scenes[currentStoryScene].classList.remove("active");
+  currentStoryScene++;
+  if (currentStoryScene == 3) {
     document.getElementById("cat").style.display = "flex";
     document.getElementById("speaker1").style.display = "flex";
     document.getElementById("speaker2").style.display = "flex";
     document.getElementById("speaker3").style.display = "flex";
     document.getElementById("speaker4").style.display = "flex";
+    document.getElementById("storyModal").style.display = "none";
   }
+  if (currentStoryScene == 4) {
+    document.getElementById("storyModal").style.display = "none";
+  }
+
+  scenes[currentStoryScene].classList.add("active");
 }
 
 function hideModal() {
@@ -97,6 +102,7 @@ function numberCheck() {
 
 function dialPolice() {
   document.getElementById("dial").play();
+  document.getElementById("storyModal").style.display = "flex";
   document.getElementById("stairs").style.display = "flex";
   document.getElementById("cat").style.display = "none";
   document.getElementById("speaker1").style.display = "none";
@@ -116,6 +122,8 @@ function end() {
   document.getElementById("speaker2").style.display = "none";
   document.getElementById("speaker3").style.display = "none";
   document.getElementById("speaker4").style.display = "none";
+  document.getElementById("lilSquare").style.display = "none";
+  document.getElementById("bigSquare").style.display = "none";
 }
 
 function square() {
@@ -127,5 +135,6 @@ function bigSquare() {
   document.getElementById("lilSquare").style.display = "none";
 }
 function noSquare() {
+  document.getElementById("lilSquare").style.display = "none";
   document.getElementById("bigSquare").style.display = "none";
 }
