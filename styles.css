@@ -36,12 +36,75 @@ body {
   background-size: 100% 100%;
 }
 
-.dialogue {
+.story-modal {
+  display: flex;
   position: fixed;
-  left: 20%;
-  bottom: 5%;
-  width: 60%;
-  height: 40%;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 99999;
+  background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.35)),
+    url("images/Haunted Industrial Containment Lab.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  justify-content: center;
+  align-items: flex-end;
+  font-family: monospace;
+  color: white;
+}
+
+.story-content {
+  position: relative;
+  width: 90%;
+  max-width: 1100px;
+  margin-bottom: 4vh;
+  padding: 25px 35px;
+  box-sizing: border-box;
+  font-family: "Rubik Wet Paint", cursive;
+  background: rgba(10, 13, 11, 0.95);
+  border: 2px solid #819477;
+  border-radius: 10px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.8);
+}
+
+.story-scene {
+  display: none;
+  min-height: 110px;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.story-scene.active {
+  display: flex;
+}
+
+.story-indicator {
+  color: #a6c49b;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.story-scene {
+  font-size: 21px;
+  line-height: 1.6;
+  letter-spacing: 1px;
+  margin: 0;
+}
+#storyContinue {
+  display: block;
+  margin: 15px 0 0 auto;
+  padding: 12px 25px;
+  background: #354b35;
+  color: #d8e8ce;
+  border: 1px solid #8da77e;
+  border-radius: 5px;
+  font-family: monospace;
+  font-size: 15px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: 0.2s ease;
 }
 
 .b-row {
