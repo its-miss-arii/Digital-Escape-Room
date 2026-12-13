@@ -102,6 +102,7 @@ function numberCheck() {
 
 function dialPolice() {
   document.getElementById("dial").play();
+  document.getElementById("phone").style.display = "none";
   document.getElementById("storyModal").style.display = "flex";
   document.getElementById("stairs").style.display = "flex";
   document.getElementById("cat").style.display = "none";
